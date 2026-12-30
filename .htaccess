@@ -1,0 +1,11 @@
+# Apache helpers for XAMPP / shared hosting
+DirectoryIndex index.php
+
+ErrorDocument 404 /nasha/404.php
+
+# Serve dynamic sitemap at /sitemap.xml
+RewriteEngine On
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# If this folder is the domain root, change ErrorDocument to /404.php
+# ErrorDocument 404 /404.php
